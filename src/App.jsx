@@ -23,6 +23,18 @@ const PROJECTS = [
     color: '#e17055',
   },
   {
+    title: 'CloudSync',
+    desc: 'Seamless file synchronization service with end-to-end encryption.',
+    tags: ['Go', 'AWS', 'Docker'],
+    color: '#e17055',
+  },
+  {
+    title: 'CloudSync',
+    desc: 'Seamless file synchronization service with end-to-end encryption.',
+    tags: ['Go', 'AWS', 'Docker'],
+    color: '#e17055',
+  },
+  {
     title: 'PixelForge',
     desc: 'Browser-based collaborative design tool for rapid prototyping.',
     tags: ['Canvas API', 'WebSocket', 'Vue'],
