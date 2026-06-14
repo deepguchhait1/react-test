@@ -35,6 +35,9 @@ const SKILLS = [
   { name: 'Backend', icon: '▲', items: ['Node.js', 'Python', 'Go', 'PostgreSQL'] },
   { name: 'Design', icon: '●', items: ['Figma', 'Motion', 'UI/UX', 'Prototyping'] },
   { name: 'DevOps', icon: '■', items: ['Docker', 'AWS', 'CI/CD', 'Kubernetes'] },
+  { name: 'DevOps', icon: '■', items: ['Docker', 'AWS', 'CI/CD', 'Kubernetes'] },
+  { name: 'DevOps', icon: '■', items: ['Docker', 'AWS', 'CI/CD', 'Kubernetes'] },
+  { name: 'DevOps', icon: '■', items: ['Docker', 'AWS', 'CI/CD', 'Kubernetes'] },
 ]
 
 function App() {
